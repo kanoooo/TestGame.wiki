@@ -1,1 +1,1 @@
-http://negi-lab.blog.jp/GameAtGitHubPages
+http://negi-lab.blog.jp/NetlifyWebGL
