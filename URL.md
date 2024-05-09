@@ -1,1 +1,1 @@
-[[[GitHub Actionsは無料アカウント](http://negi-lab.blog.jp/NetlifyWebGL)](http://negi-lab.blog.jp/GameAtGitHubPages)](http://negi-lab.blog.jp/GameAtGitHubPages)
+http://negi-lab.blog.jp/GameAtGitHubPages
